@@ -1,0 +1,4 @@
+# Plugins
+- `HtmlWebpackPlugin`
+- `MiniCssExtractPlugin`
+- `DefinePlugin`
